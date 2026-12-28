@@ -1,7 +1,7 @@
 name = "KernelSmoothing"
 uuid = "724a8e84-0a16-41a9-ba90-78f60180b487"
-authors = ["Mladen Kolar <mkolar@usc.edu>"]
 version = "0.1.0"
+authors = ["Mladen Kolar <mkolar@usc.edu>"]
 
 [deps]
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
@@ -24,7 +24,7 @@ Distributions = "0.25"
 ForwardDiff = "1"
 LinearAlgebra = "1"
 PrecompileTools = "1"
-ProximalBase = "0.5.3"
+ProximalBase = "0.5.3, 0.6"
 QuadGK = "2"
 Random = "1"
 RecipesBase = "1"
